@@ -1,0 +1,57 @@
+text,label,start,end,sentence,page
+ESG,ORG,7,10,ANNUAL ESG AND SUSTAINABILITY REPORT 2023 EXECUTIVE SUMMARY BHP Group Limited is committed to achieving net zero operational greenhouse gas emissions by 2050.,1
+SUSTAINABILITY,ORG,15,29,ANNUAL ESG AND SUSTAINABILITY REPORT 2023 EXECUTIVE SUMMARY BHP Group Limited is committed to achieving net zero operational greenhouse gas emissions by 2050.,1
+BHP Group Limited,ORG,60,77,ANNUAL ESG AND SUSTAINABILITY REPORT 2023 EXECUTIVE SUMMARY BHP Group Limited is committed to achieving net zero operational greenhouse gas emissions by 2050.,1
+2050,DATE,153,157,ANNUAL ESG AND SUSTAINABILITY REPORT 2023 EXECUTIVE SUMMARY BHP Group Limited is committed to achieving net zero operational greenhouse gas emissions by 2050.,1
+2023,DATE,3,7,"In 2023, we reduced Scope 1 and Scope 2 emissions by 12 percent compared to our 2020 baseline.",1
+12 percent,PERCENT,53,63,"In 2023, we reduced Scope 1 and Scope 2 emissions by 12 percent compared to our 2020 baseline.",1
+2020,DATE,80,84,"In 2023, we reduced Scope 1 and Scope 2 emissions by 12 percent compared to our 2020 baseline.",1
+USD 400 million,MONEY,47,62,ENVIRONMENTAL PERFORMANCE The company invested USD 400 million in renewable energy projects across Australia and Chile.,1
+Australia,GPE,99,108,ENVIRONMENTAL PERFORMANCE The company invested USD 400 million in renewable energy projects across Australia and Chile.,1
+Chile,GPE,113,118,ENVIRONMENTAL PERFORMANCE The company invested USD 400 million in renewable energy projects across Australia and Chile.,1
+15 percent,PERCENT,46,56,Our operational carbon intensity decreased by 15 percent in fiscal year 2023.,1
+fiscal year 2023,DATE,60,76,Our operational carbon intensity decreased by 15 percent in fiscal year 2023.,1
+30 percent,PERCENT,19,29,We are targeting a 30 percent reduction in greenhouse gas emissions by 2030.,1
+2030,DATE,71,75,We are targeting a 30 percent reduction in greenhouse gas emissions by 2030.,1
+Solar,ORG,0,5,Solar and wind energy now account for 35 percent of our total energy consumption.,1
+35 percent,PERCENT,38,48,Solar and wind energy now account for 35 percent of our total energy consumption.,1
+8 percent,PERCENT,56,65,Water consumption at our mining operations decreased by 8 percent year on year.,1
+year,DATE,74,78,Water consumption at our mining operations decreased by 8 percent year on year.,1
+95 percent,PERCENT,47,57,Biodiversity management plans are in place for 95 percent of our operational sites.,1
+78 percent,PERCENT,35,45,Waste recycling rates increased to 78 percent across all facilities in Australia.,1
+Australia,GPE,71,80,Waste recycling rates increased to 78 percent across all facilities in Australia.,1
+32 percent,PERCENT,35,45,SOCIAL PERFORMANCE Women represent 32 percent of our global workforce as of December 2023.,1
+December 2023,DATE,76,89,SOCIAL PERFORMANCE Women represent 32 percent of our global workforce as of December 2023.,1
+30 percent,PERCENT,43,53,We exceeded our gender diversity target of 30 percent set by the Board in 2021.,1
+Board,ORG,65,70,We exceeded our gender diversity target of 30 percent set by the Board in 2021.,1
+2021,DATE,74,78,We exceeded our gender diversity target of 30 percent set by the Board in 2021.,1
+Queensland,GPE,62,72,Indigenous employment programs delivered 450 new roles across Queensland and Western Australia.,1
+USD 50 million,MONEY,30,44,Community investment totalled USD 50 million across education health and infrastructure programs.,1
+85 percent,PERCENT,48,58,Human rights due diligence was conducted across 85 percent of our tier one suppliers.,1
+GOVERNANCE The Board of Directors,ORG,0,33,GOVERNANCE The Board of Directors approved a new climate risk governance framework in March 2023.,1
+March 2023,DATE,86,96,GOVERNANCE The Board of Directors approved a new climate risk governance framework in March 2023.,1
+ESG,ORG,40,43,Executive remuneration is now linked to ESG performance metrics including emissions reduction.,1
+TCFD,ORG,82,86,The Audit and Risk Committee reviewed climate-related financial disclosures under TCFD guidelines.,1
+fiscal year 2023,DATE,78,94,Compliance with ASX Corporate Governance Principles was maintained throughout fiscal year 2023.,1
+BHP,ORG,0,3,BHP disclosed climate scenario analysis results aligned with IPCC 1.5 degree pathways.,1
+the Australian National Greenhouse and Energy Reporting Act,ORG,40,99,REGULATORY COMPLIANCE BHP complies with the Australian National Greenhouse and Energy Reporting Act 2007.,1
+2007,DATE,100,104,REGULATORY COMPLIANCE BHP complies with the Australian National Greenhouse and Energy Reporting Act 2007.,1
+TCFD,ORG,24,28,We submitted our annual TCFD aligned climate disclosure to the Australian Securities Exchange.,1
+the Australian Securities Exchange,ORG,59,93,We submitted our annual TCFD aligned climate disclosure to the Australian Securities Exchange.,1
+2018,DATE,39,43,Compliance with the Modern Slavery Act 2018 is maintained through annual reporting obligations.,1
+annual,DATE,66,72,Compliance with the Modern Slavery Act 2018 is maintained through annual reporting obligations.,1
+Chile,GPE,29,34,Carbon pricing mechanisms in Chile and Australia affect approximately 40 percent of our operations.,1
+Australia,GPE,39,48,Carbon pricing mechanisms in Chile and Australia affect approximately 40 percent of our operations.,1
+approximately 40 percent,PERCENT,56,80,Carbon pricing mechanisms in Chile and Australia affect approximately 40 percent of our operations.,1
+the Australian Securities and Investments Commission,ORG,27,79,We engage proactively with the Australian Securities and Investments Commission on,1
+The International Sustainability Standards Board,ORG,0,48,The International Sustainability Standards Board ISSB framework guides our reporting approach from 2024.,2
+2024,DATE,99,103,The International Sustainability Standards Board ISSB framework guides our reporting approach from 2024.,2
+2050,DATE,66,70,TARGETS AND COMMITMENTS Net zero Scope 1 and Scope 2 emissions by 2050 across all operated assets.,2
+30 percent,PERCENT,0,10,30 percent reduction in operational emissions by 2030 versus 2020 baseline.,2
+2030,DATE,49,53,30 percent reduction in operational emissions by 2030 versus 2020 baseline.,2
+2020,DATE,61,65,30 percent reduction in operational emissions by 2030 versus 2020 baseline.,2
+2025,DATE,77,81,USD 1 billion allocated to future facing commodities and green technology by 2025.,2
+40 percent,PERCENT,0,10,40 percent female representation in senior leadership roles by 2025.,2
+2025,DATE,63,67,40 percent female representation in senior leadership roles by 2025.,2
+100 percent,PERCENT,0,11,100 percent renewable electricity at all major processing facilities by 2030.,2
+2030,DATE,72,76,100 percent renewable electricity at all major processing facilities by 2030.,2
